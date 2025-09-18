@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Benefix.Chat_IA"
+             Title="Chat IA"
+             BackgroundColor="AliceBlue">
+    <Grid RowDefinitions="*,Auto" Padding="10">
+
+        <!-- Mensagens -->
+        <CollectionView x:Name="MessagesView"
+                        VerticalOptions="Fill"
+                        Margin="0,0,0,10">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="10"
+                           Margin="5"
+                           StrokeShape="RoundRectangle 10"
+                           BackgroundColor="{Binding Color}"
+                           HorizontalOptions="{Binding Alignment}">
+                        <Label Text="{Binding Text}" TextColor="Black"/>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Entrada e botão -->
+        <Grid Row="1" ColumnSpacing="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <Border Stroke="DarkSlateGray" StrokeThickness="1" StrokeShape="RoundRectangle 10">
+            <Entry x:Name="MessageEntry"
+                   Placeholder="Digite sua mensagem..."
+                   ReturnType="Send"
+                   TextColor="Black"
+                   BackgroundColor="LightGray"
+                   Completed="OnSendClicked" />
+            </Border>
+            <Button Text="Enviar"
+                    TextColor="White"
+                    BackgroundColor="#2a3d31"
+                    FontAttributes="Bold"
+                    Grid.Column="1"
+                    Clicked="OnSendClicked" />
+        </Grid>
+    </Grid>
+</ContentPage>

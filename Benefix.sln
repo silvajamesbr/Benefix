@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Benefix", "Benefix.csproj", "{5C5CB3E0-7CAB-4761-A355-68C1C83159F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C5CB3E0-7CAB-4761-A355-68C1C83159F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C5CB3E0-7CAB-4761-A355-68C1C83159F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C5CB3E0-7CAB-4761-A355-68C1C83159F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C5CB3E0-7CAB-4761-A355-68C1C83159F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {75336EC9-29C6-467B-9616-EC3E499F5B5F}
+	EndGlobalSection
+EndGlobal

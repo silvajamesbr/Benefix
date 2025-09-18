@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Benefix.MainPage"
+             BackgroundColor="AliceBlue"
+             Title="BENEFIX"
+             Shell.FlyoutItemIsVisible="True"
+             >
+    <ScrollView>
+    <VerticalStackLayout>
+
+        <Border BackgroundColor="#3c5850"
+               
+             WidthRequest="400"
+             HeightRequest="180"
+             StrokeShape="RoundRectangle 0, 0,100,100"
+             VerticalOptions="Start"
+             HorizontalOptions="Center"
+                Margin="-2"
+             >
+            <Border.Shadow>
+                <Shadow
+            Brush="Black"
+            Offset="10,1"
+            Radius="15"
+            Opacity="0.5"/>
+            </Border.Shadow>
+
+            <Grid  RowDefinitions="Auto, *"
+      ColumnDefinitions="*">
+                <Line
+              BackgroundColor="#3c5850"
+              Stroke="White"
+                  StrokeThickness="4"
+                  VerticalOptions="Start"
+                  HorizontalOptions="Center"
+                  X1="1"
+                  X2="270"
+                    Grid.Row="0"
+                  />
+            
+                <!-- Linha 2: duas colunas -->
+                    <Grid Grid.Row="1"
+          ColumnDefinitions="Auto, *">
+
+                        <!-- Coluna 1 -->
+                    <Border StrokeShape="Ellipse 200" HeightRequest="83" WidthRequest="85" Margin="50,-55,0,0">
+                        <Image Source="exemplo.jpg" HeightRequest="100" WidthRequest="100"  VerticalOptions="Center" HorizontalOptions="Center"/>
+                    </Border>
+
+                        <!-- Coluna 2: com duas linhas internas -->
+                        <Grid Grid.Column="1"
+              RowDefinitions="*, *, *" 
+              BackgroundColor="#3c5850">
+                        <Border BackgroundColor="#3c5850" VerticalOptions="Center" HorizontalOptions="Center" Margin="0, 90, 20,0" HeightRequest="120" WidthRequest="230"
+                                StrokeShape="RoundRectangle 20" Stroke="Transparent"
+                                >
+                            <StackLayout>
+                                <Grid Grid.Row="0" ColumnDefinitions="Auto ,*">
+                                    <Label Text="  Colaborador:  "
+                                   Margin="0,10,0,0"
+                                   FontAttributes="Bold"
+                                   FontSize="16"
+                   TextColor="White"
+                   Grid.Row="0" Grid.Column="0"
+                   HorizontalOptions="End"
+                   VerticalOptions="Center" />
+                                
+                                <Label Text="Anna Azevedo"
+                                       FontAttributes="Bold"
+                                       FontSize="14"
+         TextColor="White"
+         Grid.Row="0" Grid.Column="1"
+         HorizontalOptions="Start"
+         VerticalOptions="End" />
+                                </Grid>
+                                <Grid Grid.Row="1" ColumnDefinitions="Auto,*">
+                                    <Label Text="  Empresa:  "
+                          Margin="0,10,0,0"
+                          FontAttributes="Bold"
+                          FontSize="16"
+          TextColor="White"
+          Grid.Row="1" Grid.Column="0"
+          HorizontalOptions="Start"
+          VerticalOptions="Start" />
+
+                                    <Label Text="UBM"
+                              FontAttributes="Bold"
+                              FontSize="14"
+TextColor="White"
+Grid.Row="1" Grid.Column="1"
+HorizontalOptions="Start"
+VerticalOptions="End" />
+                                </Grid>
+                                <Grid Grid.Row="1" ColumnDefinitions="Auto,*">
+                                    <Label Text="  Credencial:  "
+                          Margin="0,10,0,0"
+                          FontAttributes="Bold"
+                          FontSize="16"
+          TextColor="White"
+          Grid.Row="1" Grid.Column="0"
+          HorizontalOptions="Start"
+          VerticalOptions="Start" />
+
+                                    <Label Text="2024100307"
+                              FontAttributes="Bold"
+                              FontSize="14"
+TextColor="White"
+Grid.Row="1" Grid.Column="1"
+HorizontalOptions="Start"
+VerticalOptions="End" />
+                                </Grid>
+                            </StackLayout>
+                        </Border>
+                    </Grid>
+                    </Grid>
+                </Grid>
+
+
+
+        </Border>
+        <Grid ColumnDefinitions="*,*" Margin="10,30,0,0" >
+            <Border WidthRequest="150" HeightRequest="100" HorizontalOptions="Start" StrokeShape="RoundRectangle 20" Stroke="Transparent">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#afc6b1" Offset="0"/>
+                            <GradientStop Color="#9ab7a2" Offset="0.3"/>
+                            <GradientStop Color="#7a9884" Offset="0.7"/>
+                            <GradientStop Color="#5a7966" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.Shadow>
+                        <Shadow
+         Brush="Black"
+         Offset="10,1"
+         Radius="15"
+         Opacity="0.3"/>
+                    </Border.Shadow>
+                    <StackLayout Grid.Column="0">
+            
+        <Label Margin="0,10,0,0"
+            Text="VA / VR"
+               FontAttributes="Bold"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            TextColor="White"
+                            
+            FontSize="20"/>
+                    <Label 
+            Text="R$ 302,57"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+                        Margin="5"
+            TextColor="White"
+                        
+                            FontAttributes="Bold"
+            FontSize="20"/>    
+                                            <Label 
+            Text="Próxima recarga: 24/05"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+                        Margin="5"
+            TextColor="White"
+                        
+                            FontAttributes="Bold"
+            FontSize="12"/>  
+                
+            
+        </StackLayout>
+            </Border>
+                <Border Grid.Column="1" WidthRequest="150" HeightRequest="100" HorizontalOptions="Start" StrokeShape="RoundRectangle 20" Stroke="Transparent">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#afc6b1" Offset="0"/>
+                            <GradientStop Color="#9ab7a2" Offset="0.3"/>
+                            <GradientStop Color="#7a9884" Offset="0.7"/>
+                            <GradientStop Color="#5a7966" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.Shadow>
+                        <Shadow
+         Brush="Black"
+         Offset="10,1"
+         Radius="15"
+         Opacity="0.3"/>
+                    </Border.Shadow>
+                    <StackLayout Grid.Column="1">
+                        <Label Margin="0,10,0,0"
+         Text="VT / VC"
+            FontAttributes="Bold"
+         VerticalOptions="Center" 
+         HorizontalOptions="Center"
+         TextColor="White"
+                         
+         FontSize="20"/>
+                        <Label 
+         Text="R$ 157,85"
+         VerticalOptions="Center" 
+         HorizontalOptions="Center"
+                     Margin="5"
+         TextColor="White"
+                     
+                         FontAttributes="Bold"
+         FontSize="20"/>
+                        <Label 
+         Text="Próxima recarga: 24/05"
+         VerticalOptions="Center" 
+         HorizontalOptions="Center"
+                     Margin="5"
+         TextColor="White"
+                     
+                         FontAttributes="Bold"
+         FontSize="12"/>
+
+                    </StackLayout>
+                    </Border>
+        </Grid>
+      
+                
+            <Border Margin="5,20,5,-2"
+                    Stroke="#3c5850"
+                    StrokeThickness="2"
+                    BackgroundColor="AliceBlue"
+                    StrokeShape="RoundRectangle 20,20,0,0">
+                <Border.Shadow>
+                    <Shadow
+         Brush="Black"
+         Offset="10,1"
+         Radius="15"
+         Opacity="0.5"/>
+                </Border.Shadow>
+                <VerticalStackLayout>
+                    <Label Text="Descontos" FontAttributes="Bold" FontSize="25" Margin="19" TextColor="#3c5850" />
+                
+                
+                <Grid Margin="10"
+      HorizontalOptions="Center"
+      ColumnSpacing="10" RowSpacing="10"    
+      >
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                    
+                <Button x:Name="Mercado" Clicked="Mercado_Clicked"
+Text="Mercado" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="0" Grid.Column="0"
+        ImageSource="mercado.png"
+Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"              
+/>
+            <Button x:Name="Refeicao" Clicked="Refeicao_Clicked"
+Text="Refeição" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="0" Grid.Column="1" 
+        ImageSource="restaurantes.png"
+                    Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"   />
+            <Button x:Name="Drogaria" Clicked="Drogaria_Clicked"
+Text="Drogaria" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="0" Grid.Column="2" 
+        ImageSource="drogarias.png"
+                    Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"   />
+            <Button x:Name="Estudos" Clicked="Estudos_Clicked"
+Text="Estudos" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="1" Grid.Column="1" 
+        ImageSource="educacao.png"
+                    Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"   />
+            <Button x:Name="Posto" Clicked="Posto_Clicked"
+Text="Postos" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="1" Grid.Column="0"
+        ImageSource="posto.png"
+                    Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"/>
+            <Button x:Name="Gym" Clicked="Gym_Clicked"
+Text="Gym" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="1" Grid.Column="2"
+        ImageSource="gym.png"
+                    Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"/>
+            <Button x:Name="Saude" Clicked="Saude_Clicked"
+Text="Saúde" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="2" Grid.Column="2"
+        ImageSource="saude.png"
+                    Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"/>
+            <Button x:Name="Beleza" Clicked="Beleza_Clicked"
+Text="Beleza" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="2" Grid.Column="1"
+        ImageSource="beleza.png"
+                    Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"/>
+            <Button x:Name="Pets" Clicked="Pets_Clicked"
+Text="Pets" BackgroundColor="#2a3d31" TextColor="AliceBlue" FontAttributes="Bold" Grid.Row="2" Grid.Column="0"
+        ImageSource="pets.png"
+                    Padding="25"
+CornerRadius="20"
+ContentLayout="Top,10"/>
+        </Grid>
+                </VerticalStackLayout>
+            </Border>
+  
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

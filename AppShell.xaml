@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Benefix.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Benefix"
+    Shell.FlyoutBehavior="Flyout"
+    Shell.ForegroundColor="White"
+    Shell.BackgroundColor="#3c5850"
+    Shell.TitleColor="White"
+    FlyoutBackground="#3c5850"
+    Shell.FlyoutWidth="270"
+    Shell.TabBarTitleColor="White"
+                Shell.TabBarBackgroundColor="#3c5850" 
+                Shell.TabBarForegroundColor="AliceBlue" 
+                Shell.TabBarUnselectedColor="#afc6b1"
+    Title="Benefix">
+
+    <Shell.FlyoutHeaderTemplate>
+        <DataTemplate>
+            <Image
+           Source="benefix.png" HeightRequest="150"/>
+        </DataTemplate>
+    </Shell.FlyoutHeaderTemplate>
+
+
+
+    <Shell.FlyoutFooterTemplate>
+        <DataTemplate>
+
+            <Button Text="Logoff"
+                    x:Name="logoff"
+                       TextColor="White"
+                           FontAttributes="Bold"
+                           FontSize="15"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"
+                           Margin="0, 0, 0, 20"
+                           BorderColor="#afc6b1"
+                           BorderWidth="4"
+                           BackgroundColor="#afc6b1"
+                    Clicked="logoff_Clicked"/>
+        </DataTemplate>
+    </Shell.FlyoutFooterTemplate>
+
+
+
+    <TabBar>
+        <ShellContent Title="Home" Icon="home.png"
+                      ContentTemplate="{DataTemplate local:MainPage}"
+                      Route="MainPage"/>
+        <ShellContent Title="Eventos" Icon="alerta.png"
+                      ContentTemplate="{DataTemplate local:Eventos}"
+                      Route="Eventos"/>
+    </TabBar>
+
+
+    <FlyoutItem FlyoutDisplayOptions="AsMultipleItems">
+        <!--<ShellContent Title="Perfil" Icon="perfil.png"
+                      ContentTemplate="{DataTemplate local:Perfil}"
+                      Route="Perfil"/>-->
+    </FlyoutItem>
+
+    <MenuItem
+        x:Name="Perfil"
+        Text="Perfil"  
+        IconImageSource="perfil.png"
+        Clicked="Perfil_Clicked"/>
+        <MenuItem
+            x:Name="Chat_IA"
+        Text="Dúvidas"
+        IconImageSource="info2.png"
+            Clicked="Chat_IA_Clicked"/>
+</Shell>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Benefix.Home"
+                          BackgroundColor="#3c5850"
+             Shell.FlyoutBehavior="Disabled">
+    <ScrollView>
+    <VerticalStackLayout>
+        <Border Stroke="White"
+          StrokeShape="RoundRectangle 20"
+          HorizontalOptions="Center"
+          VerticalOptions="Center"
+          Margin="80"
+          WidthRequest="300"
+          HeightRequest="550">
+            
+            <VerticalStackLayout BackgroundColor="White">
+          <Image Source="benefix_verde.png" HorizontalOptions="Center" VerticalOptions="Center" Margin="0, 0, 0, 70" WidthRequest="250" HeightRequest="250" />
+          <Label Text="Login"
+                 TextColor="#3c5850"
+                 FontSize="30"
+                 FontAttributes="Bold"
+                 Margin="30, -90, 0 ,30"
+                 />
+          <Grid >
+              <Grid.RowDefinitions>
+                  <RowDefinition/>
+                  <RowDefinition/>
+              </Grid.RowDefinitions>
+              <Grid.ColumnDefinitions>
+                  <ColumnDefinition/>
+                  <ColumnDefinition/>
+              </Grid.ColumnDefinitions>
+              <Label
+                  Margin="45, 0, 0, 0"
+                  Text="Usuário:"
+                 TextColor="#3c5850"
+                 FontSize="22"
+                 Grid.Column="0"
+                 Grid.Row="0"/>
+                    <Border Margin="-20, 0, 50, 0"
+Grid.Column="1"
+Grid.Row="0"
+                           Stroke="#afc6b1"
+                            StrokeThickness="3"
+StrokeShape="RoundRectangle 10">
+                    <Entry x:Name="EntryUser"
+                  BackgroundColor="#3c5850"
+                               TextColor="White"
+                               FontAttributes="Bold"
+                           
+  
+                     />
+                    </Border>
+                    <Label Margin="60, 0, 0, 0"
+              Text="Senha:"
+      TextColor="#3c5850"
+         FontSize="22"
+          Grid.Column="0"
+          Grid.Row="1"
+                 
+     />
+                    <Border Grid.Column="1"
+Grid.Row="1"
+                            Margin="-20, 3, 50, 0"
+                            Stroke="#afc6b1"
+                            StrokeThickness="3"
+                            StrokeShape="RoundRectangle 10">
+          <Entry x:Name="EntrySenha"
+              BackgroundColor="#3c5850"
+                 
+                 IsPassword="True"
+                 TextColor="White"
+                 Keyboard="Default"
+                 Grid.Column="1"
+                 Grid.Row="1"/>
+                    </Border>
+                </Grid>
+
+          <Button Margin="60" 
+              WidthRequest="180"
+                  BackgroundColor="#3c5850"
+                  Text="Entrar"
+                  TextColor="White"
+                  FontAttributes="Bold"
+                  x:Name="Login"
+                  Clicked="Login_Clicked"/>
+
+      </VerticalStackLayout>
+
+
+  </Border>
+
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
